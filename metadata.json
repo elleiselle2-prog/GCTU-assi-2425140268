@@ -1,0 +1,8 @@
+{
+  "name": "GoSwift — Easy Stress-Free Trotro",
+  "description": "An early-stage Ghanaian urban mobility concept website showcasing organised, peak-hour trotro commuting across Accra and Makola for students, working professionals, and market traders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
